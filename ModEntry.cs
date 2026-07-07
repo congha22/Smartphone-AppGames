@@ -215,6 +215,8 @@ namespace SmartphoneAppGame
         {
             if (!Context.IsWorldReady)
                 return;
+            if (Game1.activeClickableMenu != null)
+                Game1.activeClickableMenu = null;
 
             Game1.currentMinigame = new AbigailGame(Game1.getCharacterFromName(npcName));
         }
